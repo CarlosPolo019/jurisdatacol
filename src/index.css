@@ -1,0 +1,42 @@
+@import url("https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Spectral:wght@500;600;700&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 42 40% 96%;
+  --foreground: 216 40% 16%;
+  --card: 42 44% 99%;
+  --card-foreground: 216 40% 18%;
+  --popover: 42 44% 99%;
+  --popover-foreground: 216 40% 16%;
+  --primary: 212 51% 27%;
+  --primary-foreground: 42 45% 96%;
+  --secondary: 204 34% 90%;
+  --secondary-foreground: 212 54% 20%;
+  --muted: 32 25% 90%;
+  --muted-foreground: 213 15% 35%;
+  --accent: 16 63% 47%;
+  --accent-foreground: 0 0% 100%;
+  --border: 214 24% 79%;
+  --input: 214 24% 79%;
+  --ring: 16 63% 47%;
+  --radius: 1rem;
+}
+
+* {
+  @apply border-border;
+}
+
+body {
+  @apply min-h-screen bg-background text-foreground font-sans antialiased;
+  background-image:
+    radial-gradient(circle at 12% 20%, rgba(39, 77, 122, 0.22), transparent 32%),
+    radial-gradient(circle at 88% 8%, rgba(212, 109, 65, 0.24), transparent 34%),
+    linear-gradient(130deg, rgba(255, 252, 244, 0.94) 0%, rgba(238, 236, 231, 0.93) 100%);
+}
+
+::selection {
+  background: rgba(205, 95, 49, 0.2);
+}
